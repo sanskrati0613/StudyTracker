@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanskrati – Study Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══ SIDEBAR ═══ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <span class="brand-dot"></span>
+      <span class="brand-name">StudyTrack</span>
+    </div>
+
+    <nav class="sidebar-nav">
+      <button class="nav-btn active" data-view="dashboard" onclick="switchView('dashboard')">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        Dashboard
+      </button>
+      <button class="nav-btn" data-view="calendar" onclick="switchView('calendar')">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        Calendar
+      </button>
+      <button class="nav-btn" data-view="tracker" onclick="switchView('tracker')">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+        Daily Tracker
+      </button>
+      <button class="nav-btn" data-view="stats" onclick="switchView('stats')">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        Progress
+      </button>
+    </nav>
+
+    <div class="sidebar-meta">
+      <div class="streak-badge" id="sidebarStreak">
+        <span class="streak-fire">🔥</span>
+        <span id="streakCount">0</span> day streak
+      </div>
+      <div class="sidebar-dates">May 12 – Jul 31</div>
+    </div>
+  </aside>
+
+  <!-- ═══ MAIN ═══ -->
+  <main class="main" id="mainContent">
+
+    <!-- Hamburger for mobile -->
+    <button class="hamburger" id="hamburger" onclick="toggleSidebar()" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <!-- ── DASHBOARD VIEW ── -->
+    <section class="view active" id="view-dashboard">
+      <header class="view-header">
+        <div>
+          <h1 class="view-title">Good morning, Sanskrati ✦</h1>
+          <p class="view-sub" id="dashDate"></p>
+        </div>
+        <button class="btn-secondary" onclick="switchView('tracker'); setTodayInTracker()">
+          Open Today →
+        </button>
+      </header>
+
+      <!-- Hero stats -->
+      <div class="stat-grid">
+        <div class="stat-card stat-primary">
+          <div class="stat-label">Overall Progress</div>
+          <div class="stat-value" id="dashOverall">0%</div>
+          <div class="stat-bar"><div class="stat-bar-fill" id="dashOverallBar" style="width:0%"></div></div>
+          <div class="stat-sub" id="dashDaysActive">0 of 82 days tracked</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">This Week</div>
+          <div class="stat-value accent-green" id="dashWeek">0%</div>
+          <div class="stat-sub" id="dashWeekSub">Weekly average</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Days Left</div>
+          <div class="stat-value accent-terra" id="dashDaysLeft">–</div>
+          <div class="stat-sub">Until July 31</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Current Streak</div>
+          <div class="stat-value accent-sage" id="dashBestStreak">0 🔥</div>
+          <div class="stat-sub">Consecutive days</div>
+        </div>
+      </div>
+
+      <!-- Today quick view -->
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">Today's Goals</h2>
+          <div id="dailyTargetBox" style="margin-top:10px;font-size:14px;color:#7A7570;"></div>
+          <span class="pill" id="dashTodayPct">0% done</span>
+        </div>
+        <div class="today-goals" id="dashGoalsList"></div>
+      </div>
+
+      <!-- Weekly chart -->
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">Weekly Heatmap</h2>
+          <div id="weeklyGraphWrapper">
+            <div id="weeklyGraph"></div>
+            <div id="weeklyLabels" style="display:flex;gap:8px;margin-top:6px;"></div>
+          </div>
+          <span class="muted-text" id="dashWeekLabel"></span>
+        </div>
+        <div class="heatmap-wrap" id="heatmap"></div>
+      </div>
+
+      <!-- Subject breakdown -->
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">Subject Completion</h2>
+        </div>
+        <div class="subject-breakdown" id="subjectBreakdown"></div>
+      </div>
+    </section>
+
+    <!-- ── CALENDAR VIEW ── -->
+    <section class="view" id="view-calendar">
+      <header class="view-header">
+        <div>
+          <h1 class="view-title">Calendar</h1>
+          <p class="view-sub">May 12 – July 31, 2026</p>
+        </div>
+        <div class="cal-nav">
+          <button class="btn-icon" onclick="prevMonth()">&#8249;</button>
+          <span class="cal-month-label" id="calMonthLabel"></span>
+          <button class="btn-icon" onclick="nextMonth()">&#8250;</button>
+        </div>
+      </header>
+      <div class="calendar-grid-wrap">
+        <div class="cal-weekdays">
+          <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+        </div>
+        <div class="cal-days" id="calDays"></div>
+      </div>
+      <div class="cal-legend">
+        <span class="legend-item"><span class="legend-dot ld-none"></span> Not started</span>
+        <span class="legend-item"><span class="legend-dot ld-low"></span> &lt;40%</span>
+        <span class="legend-item"><span class="legend-dot ld-mid"></span> 40–70%</span>
+        <span class="legend-item"><span class="legend-dot ld-high"></span> 70–99%</span>
+        <span class="legend-item"><span class="legend-dot ld-full"></span> 100%</span>
+      </div>
+    </section>
+
+    <!-- ── TRACKER VIEW ── -->
+    <section class="view" id="view-tracker">
+      <header class="view-header">
+        <div>
+          <h1 class="view-title">Daily Tracker</h1>
+          <p class="view-sub">Log your hours and notes for each subject</p>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center">
+          <button class="btn-icon" onclick="moveDay(-1)">&#8249;</button>
+          <input type="date" class="date-picker" id="trackerDatePicker" onchange="loadTrackerDay()" />
+          <button class="btn-icon" onclick="moveDay(1)">&#8250;</button>
+        </div>
+      </header>
+
+      <!-- Day summary bar -->
+      <div class="day-summary-bar">
+        <div class="dsb-info">
+          <span class="dsb-date" id="trackerDayLabel"></span>
+          <span class="dsb-pct" id="trackerDayPct">0% complete</span>
+        </div>
+        <div class="dsb-progress">
+          <div class="dsb-fill" id="trackerDayBar" style="width:0%"></div>
+        </div>
+      </div>
+
+      <!-- Goal cards -->
+      <div class="goals-list" id="goalCards"></div>
+
+      <!-- Day notes -->
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">Day Notes</h2>
+        </div>
+        <textarea class="day-notes-input" id="dayNotesInput" placeholder="Any general notes, wins, blockers, mood for the day…" onchange="saveDayNotes()"></textarea>
+      </div>
+
+      <!-- Reset day -->
+      <div style="display:flex;justify-content:flex-end;margin-top:8px">
+        <button class="btn-danger" onclick="resetDay()">Reset This Day</button>
+      </div>
+    </section>
+
+    <!-- ── STATS VIEW ── -->
+    <section class="view" id="view-stats">
+      <header class="view-header">
+        <h1 class="view-title">Progress Analytics</h1>
+      </header>
+
+      <!-- Monthly breakdown -->
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">Monthly Progress</h2>
+        </div>
+        <div class="monthly-bars" id="monthlyBars"></div>
+      </div>
+
+      <!-- Per-subject detailed -->
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">Subject Deep Dive</h2>
+        </div>
+        <div id="subjectDeep"></div>
+      </div>
+
+      <!-- Streak calendar  -->
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">Full Streak Map</h2>
+          <span class="muted-text">May – July 2026</span>
+        </div>
+        <div class="streak-map" id="streakMap"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+  <div id="globalTooltip"></div>
+</body>
+</html>
