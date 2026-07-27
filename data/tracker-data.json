@@ -1,0 +1,386 @@
+{
+  "2026-05-12": {
+    "goals": {
+      "fullstack": {
+        "checks": [
+          "HTML/CSS"
+        ],
+        "notes": "I studied CSS for around 90 minutes. Learned concepts from youtube.",
+        "minutes": 90
+      },
+      "project": {
+        "checks": [
+          "Feature Build",
+          "Bug Fixes",
+          "Testing"
+        ],
+        "notes": "Worked on this study tracker project, build it using claude, fixed it's issues and tested it by tracking today's progress.\nTook much longer than 2 hours on it I was still productive even if took longer than expected.",
+        "minutes": 120
+      },
+      "dsa": {
+        "checks": [],
+        "notes": "",
+        "minutes": 0
+      },
+      "python": {
+        "checks": [
+          "Python"
+        ],
+        "notes": "I searched for my old Python notes and the site I used to study from and revised just a little bit.",
+        "minutes": 15
+      },
+      "resume": {
+        "checks": [],
+        "notes": "",
+        "minutes": 0
+      }
+    },
+    "dayNotes": "Considering it was the first day, I did good. Overall a productive day even though I didn't complete my goal."
+  },
+  "2026-05-13": {
+    "goals": {
+      "project": {
+        "checks": [
+          "Bug Fixes",
+          "Testing"
+        ],
+        "notes": "Fixed issues in the code of this study tracker.",
+        "minutes": 45
+      },
+      "fullstack": {
+        "checks": [
+          "HTML/CSS"
+        ],
+        "notes": "Studied Properties of Flexbox ",
+        "minutes": 30
+      },
+      "dsa": {
+        "checks": [],
+        "notes": "",
+        "minutes": 0
+      },
+      "python": {
+        "checks": [],
+        "notes": "",
+        "minutes": 0
+      },
+      "resume": {
+        "checks": [],
+        "notes": "",
+        "minutes": 0
+      }
+    },
+    "dayNotes": "It was a slow day, and I was a little disappointed, as it wasn't very productive. Had internet issues, which made me lazy."
+  },
+  "2026-05-14": {
+    "goals": {
+      "resume": {
+        "checks": [],
+        "notes": "Updated my resume for a particular profile and applied to multiple companies as well. Also sent my resume to Nagarro Software Company through a referral.",
+        "minutes": 30
+      },
+      "fullstack": {
+        "checks": [
+          "HTML/CSS"
+        ],
+        "notes": "",
+        "minutes": 60
+      },
+      "dsa": {
+        "checks": [],
+        "notes": "",
+        "minutes": 0
+      },
+      "python": {
+        "checks": [],
+        "notes": "",
+        "minutes": 0
+      },
+      "project": {
+        "checks": [],
+        "notes": "",
+        "minutes": 0
+      }
+    },
+    "dayNotes": ""
+  },
+  "2026-05-16": {
+    "goals": {
+      "resume": {
+        "checks": [
+          "Applied Today"
+        ],
+        "notes": "Applied on naukri.com and checked mail; Infosys test on 17.\nApplied on Indeed as well (30 min extra from the assigned time).",
+        "minutes": 60
+      },
+      "fullstack": {
+        "checks": [
+          "HTML/CSS"
+        ],
+        "notes": "",
+        "minutes": 90
+      },
+      "python": {
+        "checks": [
+          "Python"
+        ],
+        "notes": "Revised the concepts of python from the course I was previously taking.",
+        "minutes": 60
+      },
+      "dsa": {
+        "minutes": 0,
+        "checks": [],
+        "notes": ""
+      },
+      "project": {
+        "minutes": 0,
+        "checks": [],
+        "notes": ""
+      }
+    },
+    "dayNotes": ""
+  },
+  "2026-05-17": {
+    "goals": {
+      "dsa": {
+        "checks": [],
+        "notes": "Had a coding test for Infosys today for 3 hours that I completed in 2 hours.",
+        "minutes": 120
+      },
+      "fullstack": {
+        "checks": [],
+        "notes": "",
+        "minutes": 0
+      },
+      "python": {
+        "checks": [],
+        "notes": "",
+        "minutes": 0
+      },
+      "project": {
+        "checks": [],
+        "notes": "",
+        "minutes": 0
+      },
+      "resume": {
+        "checks": [
+          "Applied Today",
+          "Check Mails"
+        ],
+        "notes": "Applied for a lot of job openings...",
+        "minutes": 60
+      }
+    },
+    "dayNotes": ""
+  },
+  "2026-05-18": {
+    "goals": {
+      "fullstack": {
+        "checks": [
+          "HTML/CSS",
+          "JavaScript"
+        ],
+        "notes": "Completed my CSS tutorial video.\nStarted the JavaScript tutorial. Completed lecture 1 and learned basics of JS.",
+        "minutes": 180
+      },
+      "dsa": {
+        "checks": [],
+        "notes": "",
+        "minutes": 0
+      },
+      "python": {
+        "checks": [],
+        "notes": "",
+        "minutes": 0
+      },
+      "project": {
+        "checks": [
+          "Feature Build"
+        ],
+        "notes": "Worked on the Amazon clone project. Even 30 minutes extra than this.",
+        "minutes": 120
+      },
+      "resume": {
+        "checks": [
+          "Applied Today",
+          "Check Mails"
+        ],
+        "notes": "",
+        "minutes": 15
+      }
+    },
+    "dayNotes": ""
+  },
+  "2026-05-19": {
+    "goals": {
+      "project": {
+        "checks": [
+          "Feature Build",
+          "Bug Fixes",
+          "Testing"
+        ],
+        "notes": "Worked on the Amazon Clone project.\nAlso fixed some issues in the Study Tracker project.\nAnd added some new functionalities in the study tracker, like instead of just hours, it now tracks in hours and minutes. Also, now it has browser back and forward buttons.",
+        "minutes": 120
+      },
+      "fullstack": {
+        "checks": [
+          "JavaScript"
+        ],
+        "notes": "Learned concepts of JavaScript.\nCompleted lecture 2 of the JS series.",
+        "minutes": 120
+      },
+      "dsa": {
+        "minutes": 0,
+        "checks": [],
+        "notes": ""
+      },
+      "python": {
+        "minutes": 0,
+        "checks": [],
+        "notes": ""
+      },
+      "resume": {
+        "minutes": 10,
+        "checks": [
+          "Applied Today"
+        ],
+        "notes": ""
+      }
+    },
+    "dayNotes": ""
+  },
+  "2026-05-20": {
+    "goals": {
+      "fullstack": {
+        "minutes": 180,
+        "checks": [
+          "JavaScript"
+        ],
+        "notes": "Studied concepts of JavaScript.\nCompleted Lecture 3.\nStarted 4th lecture studied arrays and strings and their methods, etc."
+      },
+      "resume": {
+        "minutes": 60,
+        "checks": [
+          "Applied Today",
+          "Resume Update",
+          "Check Mails"
+        ],
+        "notes": "Applied on Naukri.com and Indeed. Updated my resume for general applications.\nAgain updated my resume and did an hour extra on resume updation and applying as well as researching a company."
+      },
+      "dsa": {
+        "minutes": 60,
+        "checks": [
+          "Theory/Concept"
+        ],
+        "notes": "Revised my notes to recall the concepts that I have read before.\nAlso, the codes that I had written before, revised them too."
+      },
+      "python": {
+        "minutes": 60,
+        "checks": [
+          "Python"
+        ],
+        "notes": "Revised concepts of Python until where I had learned before from the CS50 lectures."
+      },
+      "project": {
+        "minutes": 0,
+        "checks": [],
+        "notes": ""
+      }
+    },
+    "dayNotes": "Overall, a very productive day, best one till now did everything from JavaScript to Python to DSA, also applied on multiple places sent resumes and updated my resume significantly. Pretty happy with today even though could be a bit more better."
+  },
+  "2026-05-21": {
+    "goals": {
+      "fullstack": {
+        "minutes": 180,
+        "checks": [
+          "JavaScript"
+        ],
+        "notes": "Completed lectures 4 and 5 of JavaScript.\n"
+      },
+      "resume": {
+        "minutes": 60,
+        "checks": [
+          "Applied Today"
+        ],
+        "notes": "I couldn't sleep at night, so I was applying to some openings on Indeed.\nAlso applied on internshala and Naukri.com."
+      },
+      "dsa": {
+        "minutes": 0,
+        "checks": [],
+        "notes": "Yesterday I revised concepts from my notes and some code I had written before\nToday I need to do the rest of the codes and then see more codes related to the topics. Then I can move forward with new topics in the playlist."
+      },
+      "python": {
+        "minutes": 0,
+        "checks": [],
+        "notes": "I revised the lectures and notes I had done before. Now I need to revise the concepts a bit more online and then move forward with new topics."
+      },
+      "project": {
+        "minutes": 0,
+        "checks": [],
+        "notes": ""
+      }
+    },
+    "dayNotes": ""
+  },
+  "2026-05-22": {
+    "goals": {
+      "fullstack": {
+        "minutes": 120,
+        "checks": [],
+        "notes": "Revised all the concepts that I have read before because I have an interview scheduled for today."
+      },
+      "dsa": {
+        "minutes": 0,
+        "checks": [],
+        "notes": ""
+      },
+      "python": {
+        "minutes": 0,
+        "checks": [],
+        "notes": ""
+      },
+      "project": {
+        "minutes": 0,
+        "checks": [],
+        "notes": ""
+      },
+      "resume": {
+        "minutes": 0,
+        "checks": [],
+        "notes": ""
+      }
+    },
+    "dayNotes": ""
+  },
+  "2026-05-27": {
+    "goals": {
+      "fullstack": {
+        "minutes": 0,
+        "checks": [],
+        "notes": ""
+      },
+      "project": {
+        "minutes": 0,
+        "checks": [],
+        "notes": ""
+      },
+      "dsa": {
+        "minutes": 0,
+        "checks": [],
+        "notes": ""
+      },
+      "python": {
+        "minutes": 0,
+        "checks": [],
+        "notes": ""
+      },
+      "resume": {
+        "minutes": 0,
+        "checks": [],
+        "notes": ""
+      }
+    },
+    "dayNotes": "I received an offer letter from TCS and completed my goal of having a job by the end of July. I also received an offer from Viralchilly for an internship that I was supposed to start from 1 June but declined, as I have an offer from TCS. Currently I am waiting for my joining."
+  }
+}

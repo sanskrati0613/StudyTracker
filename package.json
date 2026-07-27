@@ -1,0 +1,24 @@
+{
+  "name": "studytrackerweb",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sanskrati0613/StudyTracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sanskrati0613/StudyTracker/issues"
+  },
+  "homepage": "https://github.com/sanskrati0613/StudyTracker#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

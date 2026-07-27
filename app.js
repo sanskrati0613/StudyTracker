@@ -149,48 +149,30 @@ function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
  */
 let data = {};
 
-function loadData() {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+async function loadData(){
 
-    if (raw) {
-      data = JSON.parse(raw);
+    const response = await fetch("/api/data");
 
-      // 🔥 MIGRATE OLD HOURS → MINUTES
-      Object.keys(data).forEach(dayKey => {
-        const day = data[dayKey];
+    data = await response.json();
 
-        if (!day.goals) return;
-
-        Object.keys(day.goals).forEach(goalId => {
-          const g = day.goals[goalId];
-
-          // If old format exists
-          if (g.hours !== undefined && g.minutes === undefined) {
-            g.minutes = Math.round(g.hours * 60);
-
-            // optional cleanup
-            delete g.hours;
-          }
-        });
-      });
-
-      // Save migrated format
-      saveData();
-    }
-
-  } catch (e) {
-    console.error('Failed to load data:', e);
-    data = {};
-  }
 }
 
-function saveData() {
-  try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
-  } catch (e) {
-    console.warn('Storage full or unavailable');
-  }
+async function saveData(){
+
+    await fetch("/api/save",{
+
+        method:"POST",
+
+        headers:{
+
+            "Content-Type":"application/json"
+
+        },
+
+        body:JSON.stringify(data)
+
+    });
+
 }
 
 /** Get or init a day record */
@@ -1007,9 +989,18 @@ function initDashDate() {
 }
 
 /* ── Boot ─────────────────────────────────────────────── */
-loadData();
+(async function(){
+
+    await loadData();
+
+    renderDashboard();
+
+    renderCalendar();
+
+    renderTracker();
+
+})();
 initDashDate();
-renderDashboard();
 
 /* Make functions available globally for inline HTML handlers */
 window.switchView     = switchView;
